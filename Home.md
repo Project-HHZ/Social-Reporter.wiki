@@ -1,7 +1,3 @@
-Welcome to the Social-Reporter wiki!
-
-README und Home angleichen TODO
-
 # Social Reporter
 
 ![](https://github.com/Social-Reporter-HHZ/Social-Reporter/blob/master/Images/Logo.png?raw=true)
