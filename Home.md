@@ -17,5 +17,3 @@ Das Ziel des Projekts ist die smarte Generierung von Content für Social-Media-P
 * Philipp Sautter
 * Isabel Schorm
 
-## Wiki Doku Verlinkungen TODO
-
